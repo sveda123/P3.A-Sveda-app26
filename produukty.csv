@@ -1,9 +1,9 @@
-id,nazev,popis,cena,obrazek
-1,Brzdové destičky,Náhradní destičky pro bezpečné a spolehlivé brzdění auta.,1290,https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=300&q=80
-2,Motorové oleje,Oleje pro lepší chod motoru a delší životnost vozidla.,890,https://images.unsplash.com/photo-1616788494707-ec28f08d05a1?auto=format&fit=crop&w=300&q=80
-3,Autobaterie,Výkonné baterie pro spolehlivé startování v každém počasí.,2490,https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=300&q=80
-4,LED žárovky do auta,Moderní osvětlení s vyšší svítivostí a nižší spotřebou energie.,450,https://images.unsplash.com/photo-1552656967-7a0991a13906?auto=format&fit=crop&w=300&q=80
-5,Vzduchové filtry,Filtry pomáhající udržet čistší motor a lepší výkon auta.,390,https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=300&q=80
-6,Stěrače,Kvalitní stěrače pro lepší viditelnost během deště a sněhu.,580,https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=300&q=80
-7,Sportovní volanty,Designové volanty pro sportovnější vzhled a lepší ovládání auta.,3200,https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=300&q=80
-8,Autokoberce,Ochranné koberce proti špíně vodě a opotřebení interiéru.,750,https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=300&q=80
+id,nazev,popis,cena
+1,Brzdové destičky,Náhradní destičky pro bezpečné a spolehlivé brzdění auta.,1290
+2,Motorové oleje,Oleje pro lepší chod motoru a delší životnost vozidla.,890
+3,Autobaterie,Výkonné baterie pro spolehlivé startování v každém počasí.,2490
+4,LED žárovky do auta,Moderní osvětlení s vyšší svítivostí a nižší spotřebou energie.,450
+5,Vzduchové filtry,Filtry pomáhající udržet čistší motor a lepší výkon auta.,390
+6,Stěrače,Kvalitní stěrače pro lepší viditelnost během deště a sněhu.,580
+7,Sportovní volanty,Designové volanty pro sportovnější vzhled a lepší ovládání auta.,3200
+8,Autokoberce,Ochranné koberce proti špíně vodě a opotřebení interiéru.,750
